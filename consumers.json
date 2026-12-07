@@ -185,5 +185,11 @@
     "template": "engineering/product",
     "claude_md_path": "CLAUDE.md",
     "description": "DPI Bypass Detect \u2014 multi-loader (Fabric/Forge/NeoForge) client library mod: tells other mods whether zapret/GoodbyeDPI is running (extracted from Dungeon Train)"
+  },
+  {
+    "repo": "bh679/dungeon-train-cards",
+    "template": "none",
+    "claude_md_path": "CLAUDE.md",
+    "description": "Dungeon Train Cards \u2014 daily stat cards for the DT store pages, recorded from dungeon.training"
   }
 ]
